@@ -30,5 +30,4 @@ for message in consumer:
         print(f"  ANOMALIA! Użytkownik {user_id} wykonał {count} transakcje w ciągu minuty!")
         print(f"   Szczegóły ostatniej: {tx['tx_id']} | {tx['amount']} PLN | {tx['store']}")
     else:
-        # Opcjonalne: wypisuj kropkę, żeby widzieć, że skrypt żyje
         print(".", end="", flush=True)
